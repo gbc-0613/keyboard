@@ -9,5 +9,5 @@
 - 可使用 `Space` 快速切換自然音 / `#` 音模式。
 
 ## 
-![主畫面](HW4/screenshots/piano-main.png)
-![#音模式畫面](HW4/screenshots/piano-sharp-mode.png)
+![主畫面](screenshots/piano-main.png)
+![#音模式畫面](screenshots/piano-sharp-mode.png)
